@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Tanvi%20Bansal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Business%20Analytics%20%C2%B7%20ML%20%C2%B7%20Full-Stack&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://github.com/TanviBansal09">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=700&lines=B.Tech+Chemical+Engineering+%40+IIT+Madras+(2026);I+turn+messy+data+into+decisions;Forecasting+%C2%B7+Analytics+%C2%B7+LLM+Evaluation+%C2%B7+Full-Stack;Open+to+data%2C+AI+and+software+roles" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=700&lines=Bachelor's of Engineering+Computer+Science+Engineering+%40+IIT+Madras+(2026);I+turn+messy+data+into+decisions;Forecasting+%C2%B7+Analytics+%C2%B7+LLM+Evaluation+%C2%B7+Full-Stack;Open+to+data%2C+AI+and+software+roles" alt="Typing intro"/>
 </a>
 
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20%7C%20AI%20%7C%20Full--Stack-2ea44f?style=for-the-badge)
