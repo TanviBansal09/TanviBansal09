@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Tanvi%20Bansal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Business%20Analysis%20%C2%B7%20Product%20%C2%B7%20AI%20Evaluation%20%C2%B7%20Full-Stack&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Tanvi%20Bansal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technical%20BA%20%C2%B7%20Software%20%C2%B7%20AI%20Evaluation%20%C2%B7%20Fraud%20Audit&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://github.com/TanviBansal09">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+%40+Chitkara+University+(2025);I+turn+vague+requirements+into+clear+specs;Business+Analysis+%C2%B7+AI+Evaluation+%C2%B7+Full-Stack;Open+to+product%2C+analytics%2C+AI+and+software+roles" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=700&lines=Technical+Business+Analyst+%40+Pansophic+Technologies;Fraud+Auditor+%40+Mercor;I+turn+vague+requirements+into+clear+specs;From+annotator+to+reviewer+on+AI+projects;Open+to+product%2C+analytics%2C+AI+and+software+roles" alt="Typing intro"/>
 </a>
 
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Product%20%7C%20Analytics%20%7C%20AI%20%7C%20Full--Stack-2ea44f?style=for-the-badge)
@@ -14,13 +14,15 @@
 
 ## 👋 About
 
-I'm a **Computer Science** graduate (B.Tech, Chitkara University, 2025, CGPA 9.4) who works where **business requirements, product workflows, and software** meet. I write BRDs and functional specs, map user flows, build full-stack apps, and evaluate AI systems against clear, verifiable rubrics.
+I'm a **Computer Science** graduate (Chitkara University, 2021 to 2025, CGPA 9.4) based in **Chandigarh**, working where **business requirements, software, and AI quality** meet. I write BRDs and functional specs, help build web and mobile products, and audit and evaluate AI work against clear, verifiable standards.
 
-I like owning a problem end to end: understanding what the business actually needs, turning it into something developers can build, and checking that the result really works.
+On AI projects I've grown from **annotator to reviewer** (Linguistic project) and from **writer to reviewer** (Project Odin), so I've seen the work from both sides: creating it and checking it.
 
 **Right now**
-- 📋 Business Analyst (Technical) at **Pansophic Technologies**: running discovery, writing BRDs/FRDs, and validating releases through UAT
-- 🛡️ AI Evaluation & Documentation Specialist at **Mercor**, part of the Internal Fraud Audit Team
+- 📋 **Technical Business Analyst** at Pansophic Technologies: requirement gathering, BRD/FRD, process flows, and UAT in Agile sprints
+- 💻 **Senior Software Engineer & Business Consultant** at WeRoute Systems: web and app features, testing, and client strategy
+- 🛡️ **Fraud Auditor** at Mercor: investigating work activity and documenting evidence to protect data integrity
+- 🌐 **Calibration Engineer & Ads Evaluator** at Appen, and **AI Language Evaluator** (English to Hindi) at Handshake
 - 🔎 Open to **Business Analyst · Product · Data / Finance Analyst · AI Evaluation · Full-Stack** roles
 
 ---
@@ -29,8 +31,8 @@ I like owning a problem end to end: understanding what the business actually nee
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **9.4** | **8+** | **100+** | **EN + HI** |
-| CGPA in B.Tech Computer Science | AI evaluation projects across Mercor, Appen, Micro1 and Aptura | DSA problems solved on LeetCode and GFG | languages evaluated for AI quality |
+| **9.4** | **50+** | **10+** | **EN · HI · PA** |
+| CGPA in Computer Science | developer profiles managed on the WeRoute portal I helped build | AI training and evaluation roles across Mercor, Appen, Handshake, Micro1 and Aptura | languages I annotate, review and localise in |
 
 ---
 
@@ -71,6 +73,7 @@ I like owning a problem end to end: understanding what the business actually nee
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🧑‍💻 **WeRoute Developer Management Portal** | Replaced Excel tracking with one portal for 50+ developer profiles: search and filters by stack, availability and CTC, live placement tracking across clients, rejection history and a client dashboard. Runs on web, iOS and Android | Web & mobile, shipped v1.0 at WeRoute Systems |
 | 🎥 **Real-Time Video Conferencing Platform** | Multi-user video and audio rooms with live chat, authentication, access control and participant roles | React, Node.js, Socket.io, MongoDB, REST APIs |
 | ✅ **Database & Task Management System** | Task workflows with role-based permissions, lifecycle states, CRUD operations and validation rules | React, SQL, REST APIs |
 
@@ -96,18 +99,23 @@ I like owning a problem end to end: understanding what the business actually nee
 
 | Role | Highlights |
 |---|---|
-| **Business Analyst (Technical)**, Pansophic Technologies<br>*Jan 2026 to present* | Leads discovery sessions, writes and reviews BRDs, FRDs and process flows, and validates deliverables with dev and QA teams through UAT |
-| **Freelance Tech & Business Consultant**, We Route Systems LLC<br>*Jul 2025 to present* | Shaped a vendor management platform covering rate cards, client/vendor mapping, revenue visibility and margin analysis |
-| **AI Evaluation & Documentation Specialist**, Mercor<br>*Contract, ongoing* | Member of the **Internal Fraud Audit Team**. Writer, Reviewer and QC across CompactBench, Project Anton, Project Daisy, Generalist and Linguistic Expert |
+| **Technical Business Analyst**, Pansophic Technologies<br>*Jan 2026 to present · Mohali* | Leads requirement sessions, writes BRDs and FRDs, designs process flows and use case diagrams, and coordinates UAT within Agile sprints |
+| **Senior Software Engineer & Business Consultant**, WeRoute Systems<br>*Jul 2025 to present · Remote* | Builds and tests web and app features, contributed to the Developer Management Portal, supports client strategy and market research, and writes the **WeRoute Weekly** tech newsletter |
+| **Fraud Auditor**, Mercor<br>*Nov 2026 to present* | Audits work activity through screen recordings, screenshots, browser activity and time-tracking data to spot suspicious patterns and policy violations |
+| **AI Training roles**, Mercor<br>*May 2026 to present* | Business & Professional Service Expert (multi-step LLM prompts, rubrics, golden responses), Data Annotator, Odin and Neon Reviewer, Punjabi/Hindi Generalist QC, Generalist and PowerPoint Expert |
+| **Calibration Engineer & Social Media Ads Evaluator**, Appen<br>*May 2026 to present* | Rates ads for relevance, accuracy and policy compliance, flags misleading or low-quality promotions, and keeps rater judgments calibrated |
+| **AI Language Evaluator**, Handshake<br>*Aug 2026 to present* | Localises evaluation prompts from English to Hindi so they read naturally while keeping the original intent and scope |
 | **Project Management Associate**, Source Fuse Technologies<br>*Jan to Dec 2025* | Ran sprint planning, milestone and dependency tracking, and built trackers, status reports and management decks |
-| **Rubric Writer & SWE Trajectory Annotator**, APTURA (London)<br>*Contract* | Wrote objective YES/NO rubrics and scored coding-agent trajectories on correctness, planning, tool use and testing |
-| **AI Documentation Specialist**, Micro1 · **AI Evaluation**, Appen<br>*Contract* | Created and reviewed SOPs and reports; evaluated ads (Origami), image descriptions (Ogden) and Hindi language quality (Poliwag) |
+| **Rubric Writer & SWE Trajectory Annotator**, APTURA (London) · **AI Documentation Specialist**, Micro1<br>*Contract* | Wrote objective YES/NO rubrics, scored coding-agent trajectories, and created and reviewed SOPs and reports |
 
 ---
 
 ## 🎓 Education & Certifications
 
-- 🎓 **B.Tech, Computer Science**, Chitkara University, Punjab (2021 to 2025), **CGPA 9.4**
+- 🎓 **B.E., Computer Science**, Chitkara University (2021 to 2025), **CGPA 9.4**. Web Development Society, Student Project Coordinator, Academic Excellence Society
+- 📜 Introduction to Agents, **Mercor** (2026)
+- 📜 Technical Business Analyst, **micro1** (2026)
+- 📜 Cloud Computing course, **Infosys**
 - 📜 Software Engineering, **Coursera**
 - 📜 Advanced Web Development and Certified in Python, **Coding Ninjas**
 - 🧠 **100+** Data Structures & Algorithms problems on LeetCode and GeeksforGeeks
@@ -122,6 +130,9 @@ I like owning a problem end to end: understanding what the business actually nee
   </a>
   <a href="mailto:tanvi22bansal@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://zingy-melba-cee13e.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
   </a>
   <a href="https://github.com/TanviBansal09" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
