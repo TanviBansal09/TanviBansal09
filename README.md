@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Tanvi%20Bansal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Business%20Analytics%20%C2%B7%20ML%20%C2%B7%20Full-Stack&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Tanvi%20Bansal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Business%20Analysis%20%C2%B7%20Product%20%C2%B7%20AI%20Evaluation%20%C2%B7%20Full-Stack&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://github.com/TanviBansal09">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=700&lines=Bachelor+of+Engineering+Computer+Science+%40+(2026);I+turn+messy+data+into+decisions;Forecasting+%C2%B7+Analytics+%C2%B7+LLM+Evaluation+%C2%B7+Full-Stack;Open+to+data%2C+AI+and+software+roles" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+%40+Chitkara+University+(2025);I+turn+vague+requirements+into+clear+specs;Business+Analysis+%C2%B7+AI+Evaluation+%C2%B7+Full-Stack;Open+to+product%2C+analytics%2C+AI+and+software+roles" alt="Typing intro"/>
 </a>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20%7C%20AI%20%7C%20Full--Stack-2ea44f?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Product%20%7C%20Analytics%20%7C%20AI%20%7C%20Full--Stack-2ea44f?style=for-the-badge)
 
 </div>
 
@@ -14,22 +14,23 @@
 
 ## 👋 About
 
-I'm an **IIT Madras** graduate (B.Tech, Chemical Engineering, 2026) who works at the point where **data, business strategy, and software** meet. I've built forecasting pipelines, shipped a marketplace used by **600+ people**, automated supply-chain workflows at **ChampionX**, and helped drive **Rs. 28 lakhs+ in sales** through analytics-led strategy.
+I'm a **Computer Science** graduate (B.Tech, Chitkara University, 2025, CGPA 9.4) who works where **business requirements, product workflows, and software** meet. I write BRDs and functional specs, map user flows, build full-stack apps, and evaluate AI systems against clear, verifiable rubrics.
 
-I like startup-paced teams where one person can own a problem end to end: the data, the model, the dashboard, and the product someone actually uses.
+I like owning a problem end to end: understanding what the business actually needs, turning it into something developers can build, and checking that the result really works.
 
 **Right now**
-- 🤖 AI Trainer & Evaluator at **Outlier**: writing adversarial prompts and evaluation rubrics for coding and web-development models
-- 🔎 Looking for **Data Analyst · Data Scientist · AI / ML · Full-Stack** roles, open to relocating in India or abroad
+- 📋 Business Analyst (Technical) at **Pansophic Technologies**: running discovery, writing BRDs/FRDs, and validating releases through UAT
+- 🛡️ AI Evaluation & Documentation Specialist at **Mercor**, part of the Internal Fraud Audit Team
+- 🔎 Open to **Business Analyst · Product · Data / Finance Analyst · AI Evaluation · Full-Stack** roles
 
 ---
 
-## 📈 Impact at a Glance
+## 📈 At a Glance
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **Rs. 28L+** | **600+** | **80%** | **87%** |
-| sales driven at Maviinci | users onboarded on onlinemandi | manual effort cut at ChampionX | accuracy of bubble-prediction model |
+| **9.4** | **8+** | **100+** | **EN + HI** |
+| CGPA in B.Tech Computer Science | AI evaluation projects across Mercor, Appen, Micro1 and Aptura | DSA problems solved on LeetCode and GFG | languages evaluated for AI quality |
 
 ---
 
@@ -37,43 +38,28 @@ I like startup-paced teams where one person can own a problem end to end: the da
 
 <div align="center">
 
-**Languages**
+**Languages & Databases**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-**Data, ML & Analytics**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-0B7A75?style=for-the-badge&logo=xgboost&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Full-Stack**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0A66C2?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**Tools**
+**Business & Analysis Tools**
 
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
@@ -81,23 +67,28 @@ I like startup-paced teams where one person can own a problem end to end: the da
 
 ## 🚀 Featured Projects
 
-### 📊 Data & ML
-
-| Project | What it does | Impact |
-|---|---|---|
-| ⚡ **Electricity Price Forecasting Pipeline** | Modular pipeline with automated ingestion, QA checks and 20+ features. XGBoost with time-series validation. OpenAI API turns forecasts into trading signals and written insights | **30% accuracy gain** over baseline on 8,000+ hourly records, **70% less manual effort** |
-| 📉 **Indian Stock Market Bubble Prediction** | Forecasts bubbles using the log-periodic power law (LPPL) on historical bubble cases from 1700 to 2021 | **87% accuracy**, 7 leading indicators drawn from 40+ research papers |
-| 🖼️ **Visual Question Answering** | Answers natural-language questions about images using Hugging Face BLIP-VQA and PyTorch, with fine-tuning and a web deployment | Multimodal (vision + language) prototype |
-
 ### 🌐 Full-Stack
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎨 **DigiBoard** | Real-time collaborative drawing board with shapes, draggable text, built-in chat, undo/redo and image copy/paste | Next.js, TypeScript, Express, Socket.io, Tailwind |
-| 🌾 **[onlinemandi]** | Marketplace connecting farmers and buyers, with real-time bidding and OTP auth. **600+ users** onboarded | React, Node.js, MongoDB |
-| 💬 **Real-Time Chat App** | Secure login, live online-user presence and instant messaging, with JWT auth and password hashing | React, Socket.io, Express, MongoDB |
-| 💰 **Finance Tracker** | Expense dashboard with category breakdowns and interactive charts. Per-user data isolation and optimised queries | Node.js, Express, MongoDB |
+| 🎥 **Real-Time Video Conferencing Platform** | Multi-user video and audio rooms with live chat, authentication, access control and participant roles | React, Node.js, Socket.io, MongoDB, REST APIs |
+| ✅ **Database & Task Management System** | Task workflows with role-based permissions, lifecycle states, CRUD operations and validation rules | React, SQL, REST APIs |
 
+### 🧩 Product & AI
+
+| Project | What it does | Focus |
+|---|---|---|
+| 📝 **AI Evaluation & Rubric Management Platform** | Rubric versioning, annotation queues, evidence capture, reviewer QC, and dashboards that surface scoring disagreements | Product design, QC workflows |
+| 🔍 **AI Requirement Gap Analyzer** | Flags missing, ambiguous and conflicting requirements and traceability gaps across BRDs, FRDs and user stories | Business analysis, product design |
+| 🤝 **Vendor–Talent Matching & Margin Intelligence** | Talent matching, client/vendor mapping, rate-card comparison, margin forecasting and a placement pipeline | Product design, commercial analysis |
+
+### 💹 Finance & Analytics
+
+| Project | What it does | Tools |
+|---|---|---|
+| 📊 **Quantitative & Equity Research** | DCF and relative valuation of listed companies, plus returns, volatility and drawdown analysis on price data | Excel, Python, SQL |
+| 🏦 **Retail Banking & Credit Risk** | Credit assessment model scoring applicants on income, FOIR, credit score and collateral, with KYC/AML checks | Excel |
+| 💼 **Wealth & Asset Management** | Mutual fund comparison on CAGR, Sharpe ratio and alpha, and model portfolios for different risk profiles | Excel, Python |
 
 ---
 
@@ -105,49 +96,51 @@ I like startup-paced teams where one person can own a problem end to end: the da
 
 | Role | Highlights |
 |---|---|
-| **AI Trainer & Evaluator**, Outlier AI<br>*Jun 2026 to present* | Writing adversarial prompts and evaluation rubrics from scratch (correctness, reasoning, instruction-following) and contributing benchmark coding problems |
-| **Supply Chain Analyst Intern**, ChampionX<br>*May to Jul 2025* | Built a Python tool that auto-processes SAP data to calculate dynamic lead times, plus a NetworkX (MultiDiGraph) impact-analysis algorithm. **Cut manual effort by 80%** |
-| **Web Development Intern**, onlinemandi<br>*Jan to Mar 2025* | Built the marketplace UI, real-time bidding and OTP authentication. **Onboarded 600+ users** and drove early revenue |
-| **Business Analyst Intern**, Maviinci<br>*Nov to Dec 2024* | Analysed competitors and pricing, targeted institutes before placement season for **Rs. 28 lakhs+ in sales**, designed a refund-based policy with an **85% conversion rate**, built a Tableau KPI dashboard |
-| **Financial Analyst Intern**, Varidus Asia Pacific Ventures<br>*Jul to Oct 2024* | Led a 6-person team on M&A advisory research (FinTech and Game Tech targets), generated **100+ qualified investor leads** across Brazil, North America and Asia, and simulated a $500K fintech portfolio at **2.38x DPI** |
+| **Business Analyst (Technical)**, Pansophic Technologies<br>*Jan 2026 to present* | Leads discovery sessions, writes and reviews BRDs, FRDs and process flows, and validates deliverables with dev and QA teams through UAT |
+| **Freelance Tech & Business Consultant**, We Route Systems LLC<br>*Jul 2025 to present* | Shaped a vendor management platform covering rate cards, client/vendor mapping, revenue visibility and margin analysis |
+| **AI Evaluation & Documentation Specialist**, Mercor<br>*Contract, ongoing* | Member of the **Internal Fraud Audit Team**. Writer, Reviewer and QC across CompactBench, Project Anton, Project Daisy, Generalist and Linguistic Expert |
+| **Project Management Associate**, Source Fuse Technologies<br>*Jan to Dec 2025* | Ran sprint planning, milestone and dependency tracking, and built trackers, status reports and management decks |
+| **Rubric Writer & SWE Trajectory Annotator**, APTURA (London)<br>*Contract* | Wrote objective YES/NO rubrics and scored coding-agent trajectories on correctness, planning, tool use and testing |
+| **AI Documentation Specialist**, Micro1 · **AI Evaluation**, Appen<br>*Contract* | Created and reviewed SOPs and reports; evaluated ads (Origami), image descriptions (Ogden) and Hindi language quality (Poliwag) |
 
 ---
 
-## 🏆 Achievements
+## 🎓 Education & Certifications
 
-- 🥉 3rd place, **Shaastra Biz Quiz**, Shaastra, IIT Madras
-- 🎯 Quarter-finalist, **Indian Innovation Challenge 2019**, IIM Bangalore
-- 🧠 Top 10, **Business Minds**, national-level quiz competition (DIMS)
+- 🎓 **B.Tech, Computer Science**, Chitkara University, Punjab (2021 to 2025), **CGPA 9.4**
+- 📜 Software Engineering, **Coursera**
+- 📜 Advanced Web Development and Certified in Python, **Coding Ninjas**
+- 🧠 **100+** Data Structures & Algorithms problems on LeetCode and GeeksforGeeks
 
 ---
 
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chinmayykumarr/" target="_blank">
+  <a href="https://www.linkedin.com/in/tanvi-bansal-246089294/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:chinmayykumarr@gmail.com">
+  <a href="mailto:tanvi22bansal@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/chinmayy13" target="_blank">
+  <a href="https://github.com/TanviBansal09" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-<p align="center"><i>Building something in data, AI, or product and hiring? I'd love to hear about it.</i></p>
+<p align="center"><i>Working on something in product, analytics, or AI and hiring? I'd love to hear about it.</i></p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chinmayy13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayy13&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TanviBansal09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanviBansal09&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=chinmayy13&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=TanviBansal09&theme=tokyonight&hide_border=true" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
